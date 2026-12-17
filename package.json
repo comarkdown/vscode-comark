@@ -221,7 +221,7 @@
     "@nuxt/schema": "^4.4.8",
     "@types/glob": "^9.0.0",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^25.9.3",
+    "@types/node": "^26.6.12",
     "@types/vscode": "1.42.0",
     "@vscode/test-electron": "^2.5.2",
     "@vscode/vsce": "^2.32.0",
